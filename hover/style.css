@@ -1,0 +1,140 @@
+body{
+    margin:0;
+    font-family: Arial;
+}
+
+
+/* NAVBAR */
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    background:#222;
+    color:white;
+    padding:15px 40px;
+}
+
+.nav-links{
+    display:flex;
+    gap:25px;
+    list-style:none;
+}
+
+
+/* HERO */
+
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:60px;
+    background:#f4f4f4;
+}
+
+.hero-text{
+    flex:1;
+}
+
+.hero-image{
+    flex:1;
+    display:flex;
+    justify-content:center;
+}
+
+.image-box{
+    width:250px;
+    height:200px;
+    background:#ccc;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+
+
+/* SERVICES */
+
+.services{
+    padding:50px;
+}
+
+.service-container{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+}
+
+.service-card{
+    flex-basis:250px;
+    padding:20px;
+    border:1px solid #ddd;
+}
+
+
+
+/* CARDS */
+
+.cards{
+    padding:50px;
+    background:#fafafa;
+}
+
+.card-container{
+    display:flex;
+    flex-wrap:wrap;
+    gap:25px;
+}
+
+.card{
+    flex-basis:220px;
+    flex-grow:1;
+    border:1px solid #ccc;
+    padding:20px;
+}
+
+
+
+/* GALLERY */
+
+.gallery{
+    padding:50px;
+}
+
+.gallery-container{
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.gallery-box{
+    flex-basis:200px;
+    flex-grow:1;
+    height:120px;
+    background:#ddd;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+
+
+/* FOOTER */
+
+.footer{
+    background:#222;
+    color:white;
+    padding:40px;
+}
+
+.footer-container{
+    display:flex;
+    justify-content:space-between;
+}
+
+.footer-box{
+    flex-basis:250px;
+}
